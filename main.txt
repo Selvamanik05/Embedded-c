@@ -1,0 +1,23 @@
+/* A simple LED display may represent increasing levels of a system. */
+
+#include <stdio.h>
+
+int main()
+{
+    int i, j, level;
+
+    printf("Enter number of levels: ");
+    scanf("%d", &level);
+
+    for (i = 1; i <= level; i++)
+    {
+        for (j = 1; j <= i; j++)
+        {
+            printf("* ");
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
